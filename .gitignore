@@ -31,3 +31,7 @@ build/
 
 ### VS Code ###
 .vscode/
+
+# Local Eclipse workspace and compiled Java classes
+.metadata/
+*.class
